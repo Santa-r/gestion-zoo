@@ -1,0 +1,55 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("img/img_detail.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 500px;
+    margin: 200px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.507);
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Bangers';
+    color: #3D2314;
+}
+
+h3 {
+    color: #3D2314;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin: 15px 0;
+}
+
+a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #3D2314;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,214 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: url("img/accueil.png");
+    background-size: cover;
+    background-position: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(180, 150, 100, 0.25);
+    backdrop-filter: blur(8px);
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 85%;
+    max-width: 1300px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #fdf6f0;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+h2 {
+    text-align: center;
+    font-size: 40px;
+    color: #628562;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 22px;
+    color: #a07850;
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+a.btn-retour {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: white;
+    background: #a07850;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+a.btn-retour:hover {
+    background: #6d9b6d;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: 1.5px solid #e8d5c0;
+    background: #fff9f4;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.2s;
+    color: #5a3e2b;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #6d9b6d;
+    outline: none;
+    box-shadow: 0 0 6px rgba(109,155,109,0.3);
+}
+
+form input[type="submit"] {
+    grid-column: span 2;
+    background: #6d9b6d;
+    color: white;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 14px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    letter-spacing: 1px;
+}
+
+form input[type="submit"]:hover {
+    background: #a07850;
+    transform: scale(1.02);
+}
+
+#searchInput {
+    width: 45%;
+    padding: 12px 20px;
+    margin: 20px auto;
+    display: block;
+    border: 2px solid #6d9b6d;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 15px;
+    background: #fff9f4;
+    transition: 0.2s;
+    color: #5a3e2b;
+}
+
+#searchInput:focus {
+    outline: none;
+    box-shadow: 0 0 6px rgba(109,155,109,0.3);
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+table th {
+    background: #6d9b6d;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #f0e6d8;
+}
+
+table tr:nth-child(even) {
+    background-color: #fdf6f0;
+}
+
+table tr:hover {
+    background-color: #e8f5e9;
+}
+
+table input[type="text"],
+table input[type="number"],
+table input[type="date"],
+table select {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #e8d5c0;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 13px;
+    background: #fff9f4;
+    color: #5a3e2b;
+}
+
+table input[type="submit"] {
+    width: auto;
+    padding: 6px 14px;
+    margin: 2px;
+    font-size: 12px;
+    border-radius: 15px;
+    background: #6d9b6d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+table input[type="submit"]:hover {
+    background: #a07850;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #e8d5c0;
+    margin: 30px 0;
+}
+
+.message {
+    text-align: center;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 10px;
+    color: #6d9b6d;
+    background: #f0f7f0;
+    border: 1px solid #6d9b6d;
+    margin: 15px 0;
+}
